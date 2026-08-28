@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Importa el head completo desde template.html (metas, título, Bootstrap CSS y style01.css) -->
+    <th:block th:replace="~{plantilla/template :: head}" />
+    <link href="static/css/style01.css" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- Menú de navegación -->
+<header th:replace="~{plantilla/template :: header}"></header>
+
+<main class="main-content">
+    <!-- CARRUSEL -->
+    <section>
+        <div id="carouselExampleCaptions" class="carousel slide carousel-modified" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img th:src="@{/images/teatro.jpeg}" class="d-block w-100" alt="Tu Libreto App">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Tu app para memorizar tu libreto o guión</h5>
+                        <p>Introduce el guión y prueba nuestra app para memorizar las frases de tu papel.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img th:src="@{/images/teatro01.jpg}" class="d-block w-100" alt="Actores y rodajes">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Ideal para actores y rodajes</h5>
+                        <p>Apréndete tu papel</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img th:src="@{/images/teatro02.jpg}" class="d-block w-100" alt="Ensayos de teatro">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Ensayos interactivos</h5>
+                        <p>Practica tus diálogos en cualquier momento.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img th:src="@{/images/teatro03.jpg}" class="d-block w-100" alt="Compañías teatrales">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Organiza tu elenco</h5>
+                        <p>Gestiona todos tus textos y personajes fácilmente.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN TARJETAS -->
+    <section class="container my-5 flexbox-container-modified">
+        <div class="row cards-modified">
+            <div class="col-sm-6 mb-3 mb-sm-0">
+                <div class="card card-width-modified">
+                    <div class="card-body">
+                        <h5 class="card-title">Carga tu texto</h5>
+                        <p class="card-text">Sube tus libretos en formato digital para empezar a trabajar con tus escenas.</p>
+                        <a href="#" class="btn btn-primary">Empezar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 mb-3 mb-sm-0">
+                <div class="card card-width-modified">
+                    <div class="card-body">
+                        <h5 class="card-title">Selecciona tu personaje</h5>
+                        <p class="card-text">Filtra automáticamente tus intervenciones y réplicas clave.</p>
+                        <a href="#" class="btn btn-primary">Ver demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- JS de Bootstrap para animaciones del carrusel y menú -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>
